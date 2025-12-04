@@ -1,0 +1,25 @@
+[Unit]
+Description=Flipkart Product Recommender System
+After=network.target
+
+[Service]
+Type=simple
+User=YOUR_USERNAME
+WorkingDirectory=/home/YOUR_USERNAME/flipkart-recommender
+Environment="PATH=/home/YOUR_USERNAME/flipkart-recommender/venv/bin"
+EnvironmentFile=/home/YOUR_USERNAME/flipkart-recommender/.env
+ExecStart=/home/YOUR_USERNAME/flipkart-recommender/venv/bin/gunicorn \
+    -w 1 \
+    -b 0.0.0.0:5000 \
+    --timeout 120 \
+    --access-logfile /home/YOUR_USERNAME/flipkart-recommender/logs/access.log \
+    --error-logfile /home/YOUR_USERNAME/flipkart-recommender/logs/error.log \
+    app:app
+Restart=always
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
+

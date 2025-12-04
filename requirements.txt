@@ -1,0 +1,15 @@
+langchain==0.3.27
+langchain-core>=0.3.75,<1.0.0
+langchain-community==0.3.23
+langchain-text-splitters==0.3.11
+langchain-astradb==0.6.1
+langchain-huggingface==0.1.2
+sentence-transformers>=2.2.0
+langchain-groq>=0.3.0
+datasets==2.20.0
+pypdf==5.1.0
+python-dotenv==1.0.1
+pandas==2.2.2
+flask==3.1.0
+prometheus_client==0.20.0
+gunicorn==23.0.0

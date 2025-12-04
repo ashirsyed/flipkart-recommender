@@ -1,0 +1,24 @@
+==========================================
+Starting Flipkart Product Recommender System
+==========================================
+Using project directory: /Users/ashir.hassan/Documents/scripts/FLIPKART-PRODUCT-RECOMMENDER-SYSTEM
+Starting Flask application...
+Host: 0.0.0.0
+Port: 5000
+Debug: False
+
+Application will be available at: http://0.0.0.0:5000
+Press Ctrl+C to stop the application
+
+Starting with Gunicorn (production mode)...
+Using 1 worker(s) (set GUNICORN_WORKERS in .env to change)
+[2025-12-04 07:47:07 +0800] [3891] [INFO] Starting gunicorn 23.0.0
+[2025-12-04 07:47:07 +0800] [3891] [INFO] Listening at: http://0.0.0.0:5000 (3891)
+[2025-12-04 07:47:07 +0800] [3891] [INFO] Using worker: sync
+[2025-12-04 07:47:07 +0800] [3892] [INFO] Booting worker with pid: 3892
+[2025-12-04 07:47:19,947] ERROR in app: Failed to initialize RAG chain: [Errno 8] nodename nor servname provided, or not known
+[2025-12-04 07:47:19,948] ERROR in app: Please check your environment variables (ASTRA_DB_*, GROQ_API_KEY)
+127.0.0.1 - - [04/Dec/2025:07:48:00 +0800] "GET / HTTP/1.1" 200 3549 "-" "curl/8.7.1"
+[2025-12-04 07:48:27 +0800] [3891] [INFO] Handling signal: term
+[2025-12-04 07:48:27 +0800] [3892] [INFO] Worker exiting (pid: 3892)
+[2025-12-04 07:48:28 +0800] [3891] [INFO] Shutting down: Master
